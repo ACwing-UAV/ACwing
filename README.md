@@ -22,7 +22,7 @@ belong together.
 | Folder | Repository | What |
 |---|---|---|
 | [`fw/`](https://github.com/ACwing-UAV/ACwing_FW) | ACwing_FW | flight-controller firmware (STM32WB55), Flow bridge firmware (STM32C011), PC tools in MATLAB and Python, ACwing Pilot app. Documentation: [acwing-uav.github.io/ACwing_FW](https://acwing-uav.github.io/ACwing_FW/) |
-| [`hw/`](https://github.com/ACwing-UAV/ACwing_HW) | ACwing_HW | KiCad projects and manufacturing files: FC, ESC 1S, GPS, Flow; system and stack documents |
+| [`hw/`](https://github.com/ACwing-UAV/ACwing_HW) | ACwing_HW | KiCad projects and manufacturing files: FC, ESC 4-in-1, GPS, Flow; system and stack documents |
 | [`mech/`](https://github.com/ACwing-UAV/ACwing_Mechs) | ACwing_Mechs | frames, mounts, printed parts |
 | [`brand/`](brand/) | (this repository) | logos (SVG/PNG), KiCad logo footprints `ACwing_Logo.pretty`, brand and silkscreen tools |
 
@@ -72,16 +72,18 @@ link to it and never keep a copy.
 
 | Interface | Owner | File |
 |---|---|---|
-| FC pin map (MCU pins ↔ connectors) | hw → used by fw | [`hw/00 - Docs/00 - FC_Docs/ACwing_FC_A_pinmap.md`](https://github.com/ACwing-UAV/ACwing_HW/blob/main/00%20-%20Docs/00%20-%20FC_Docs/ACwing_FC_A_pinmap.md) |
-| FC outline and holes (DXF) | hw → used by mech | [`hw/00 - Docs/00 - FC_Docs/ACwing_FC_A_outline.dxf`](https://github.com/ACwing-UAV/ACwing_HW/blob/main/00%20-%20Docs/00%20-%20FC_Docs/ACwing_FC_A_outline.dxf) |
-| Flow board outline (DXF) | hw → used by mech | [`hw/00 - Docs/03 - FLOW_Docs/ACwing_Flow_A_mech_outline.dxf`](https://github.com/ACwing-UAV/ACwing_HW/blob/main/00%20-%20Docs/03%20-%20FLOW_Docs/ACwing_Flow_A_mech_outline.dxf) |
+| FC pin map (MCU pins ↔ connectors) | hw → used by fw | [`hw/00 - Docs/00 - FC_Docs/ACwing_FC_pinmap.md`](https://github.com/ACwing-UAV/ACwing_HW/blob/main/00%20-%20Docs/00%20-%20FC_Docs/ACwing_FC_pinmap.md) |
+| FC outline, holes, free zones (DXF) | hw → used by mech | [`hw/00 - Docs/00 - FC_Docs/ACwing_FC_mech_outline.dxf`](https://github.com/ACwing-UAV/ACwing_HW/blob/main/00%20-%20Docs/00%20-%20FC_Docs/ACwing_FC_mech_outline.dxf) |
+| ESC outline, holes, free zones (DXF) | hw → used by mech | [`hw/00 - Docs/01 - ESC_Docs/ACwing_ESC_mech_outline.dxf`](https://github.com/ACwing-UAV/ACwing_HW/blob/main/00%20-%20Docs/01%20-%20ESC_Docs/ACwing_ESC_mech_outline.dxf) |
+| GPS outline, holes, free zones (DXF) | hw → used by mech | [`hw/00 - Docs/02 - GPS_Docs/ACwing_GPS_mech_outline.dxf`](https://github.com/ACwing-UAV/ACwing_HW/blob/main/00%20-%20Docs/02%20-%20GPS_Docs/ACwing_GPS_mech_outline.dxf) |
+| Flow outline, holes, free zones (DXF) | hw → used by mech | [`hw/00 - Docs/03 - FLOW_Docs/ACwing_Flow_mech_outline.dxf`](https://github.com/ACwing-UAV/ACwing_HW/blob/main/00%20-%20Docs/03%20-%20FLOW_Docs/ACwing_Flow_mech_outline.dxf) |
 | Board 3D models (STEP) | hw → used by mech | `hw/00 - Docs/<board>_Docs/<board>.step` |
 | Stack, mechanical handoff, frame answers | hw ↔ mech | [`hw/00 - Docs/04 - System_Docs`](https://github.com/ACwing-UAV/ACwing_HW/tree/main/00%20-%20Docs/04%20-%20System_Docs) |
 | ACwing Pilot protocol v2 | fw → used by the app | [`fw/03 - Docs/firmware/protocol-v2.md`](https://github.com/ACwing-UAV/ACwing_FW/blob/main/03%20-%20Docs/firmware/protocol-v2.md) |
 | Logos and logo footprints | system → used by hw, fw, mech | [`brand/`](brand/): the boards copy the footprints they use into their own library; READMEs and the documentation site load the PNGs from `raw.githubusercontent.com/ACwing-UAV/ACwing/main/brand/` |
 
 The links point to `main` of each repository; after a recursive clone the same
-files are under `hw/` and `fw/` at the pinned commit.
+files are under `hw/` and `fw/` at the pinned commit. An older pin can still have other file names.
 
 ## License
 
